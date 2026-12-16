@@ -1,7 +1,9 @@
 # veyra-tracker
 
 A small chip-tune **tracker and synthesiser** in Rust, with songs written as plain text (`.vtrk`).
-It was built for *Veyra: Dominion* and is **designed to be driven by AI coding agents such as
+It was created to make the music of [*Veyra: Dominion*](https://adriabc.top/veyra-dominion/), a
+top-down survivors-like where a succubus razes a village: every track and sound effect in the
+game was written with this tool. It is **designed to be driven by AI coding agents such as
 Claude Code**: a song is a text file an agent can write, check and render in a loop, with no GUI
 and no samples. A person can use it too, with any text editor.
 
@@ -62,5 +64,7 @@ The songs you make with it are yours. The tool puts no claim on its output.
 
 ## Origin
 
-Written by Claude (Anthropic) through Claude Code, directed by Adrià Bonnin Catalán, for the
-game *Veyra: Dominion*.
+Created to make the music of [*Veyra: Dominion*](https://adriabc.top/veyra-dominion/) (game
+page and wiki: https://adriabc.top/veyra-dominion/). Written by Claude (Anthropic) through Claude
+Code, directed by Adrià Bonnin Catalán. How AI was used in the game:
+https://adriabc.top/veyra-dominion/ai-notice/

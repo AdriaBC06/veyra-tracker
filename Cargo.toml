@@ -2,7 +2,7 @@
 name = "veyra-tracker"
 version = "0.1.0"
 edition = "2021"
-description = "A chip-tune tracker and synthesiser (NES-style voices, text songs) made to be driven by AI coding agents such as Claude Code"
+description = "A chip-tune tracker and synthesiser made for the music of Veyra: Dominion, driven by AI coding agents such as Claude Code"
 license = "MIT"
 publish = false
 
