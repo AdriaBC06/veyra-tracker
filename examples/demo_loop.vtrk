@@ -1,0 +1,82 @@
+# demo_loop: an exploration theme for a level. A minor, 4/4, 128 BPM, 16 bars.
+# The hook is in bar 1 (nothing waits to "build up": a level loop is heard for
+# minutes). Second half: same changes, the lead an octave up on a brighter
+# instrument and a snare fill at the end that throws the loop back to bar 1.
+# Chords: Am | F | C | G | Am | F | G | E (the G# leads back to Am).
+
+song Demo Loop
+tempo 128 4
+echo 0.23 0.3 0.2
+
+inst lead
+  vol 11 13 14 | 13 / 10 7 4 2 0
+  duty 1
+  vib 0.2 5.5 0.25
+inst bright
+  vol 9 11 12 | 11 / 8 5 3 1 0
+  duty 0
+  vib 0.15 6 0.2
+inst bass
+  vol 8 7 | 7 / 5 3 0
+inst pluck
+  vol 9 7 5 4 3 2 1 0
+  duty 2
+inst kick
+  vol 15 14 11 8 5 3 1 0
+  sweep -60
+inst snare
+  vol 13 12 10 8 6 5 3 2 1 0
+  pitch 24 0
+inst hat
+  vol 6 3 1 0
+
+drum k kick C2
+drum s snare A5
+drum h hat C8
+
+# Melody, one bar each (16 rows = 4 beats of 4 rows).
+pattern m1 16
+  p1 lead | E5 . . . A5 . . . G5 . E5 . D5 . C5 . |
+pattern m2 16
+  p1 lead | C5 . . . D5 . E5 . F5 . . . E5 . D5 . |
+pattern m3 16
+  p1 lead | E5 . . . G5 . . . C6 . . . B5 . G5 . |
+pattern m4 16
+  p1 lead | B5 . . . A5 . G5 . D5 . . . . . = . |
+pattern m6 16
+  p1 lead | C5 . D5 . E5 . F5 . A5 . . . G5 . F5 . |
+pattern m7 16
+  p1 lead | G5 . . . B5 . . . D6 . . . C6 . B5 . |
+pattern m8 16
+  p1 lead | G#5 . . . B5 . . . E5 . . . . . = . |
+
+# Accompaniment: arpeggios on p2 (two shapes: minor from A3, major from C4),
+# an eighth-note bass on the triangle (transposed per chord), the drum bar.
+pattern arpm 16
+  p2 pluck | A3 C4 E4 C4 A3 C4 E4 C4 A3 C4 E4 C4 A3 C4 E4 C4 |
+pattern arpM 16
+  p2 pluck | C4 E4 G4 E4 C4 E4 G4 E4 C4 E4 G4 E4 C4 E4 G4 E4 |
+pattern bass 16
+  tri bass | A2 . A2 . A2 . A2 . A2 . A2 . A2 . A2 . |
+pattern beat 16
+  noi | k . h . s . h . k . h . s . h . |
+pattern fill 16
+  noi | k . h . s . h . k . s:8 s:a s:c s:e s s |
+
+order
+  m1 arpm bass beat
+  m2 arpM+5 bass-4 beat
+  m3 arpM bass+3 beat
+  m4 arpM+7 bass-2 beat
+  m1 arpm bass beat
+  m6 arpM+5 bass-4 beat
+  m7 arpM+7 bass-2 beat
+  m8 arpM+4 bass-5 beat
+  m1+12%bright arpm bass beat
+  m2+12%bright arpM+5 bass-4 beat
+  m3+12%bright arpM bass+3 beat
+  m4+12%bright arpM+7 bass-2 beat
+  m1+12%bright arpm bass beat
+  m6+12%bright arpM+5 bass-4 beat
+  m7+12%bright arpM+7 bass-2 beat
+  m8+12%bright arpM+4 bass-5 fill

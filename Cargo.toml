@@ -1,0 +1,16 @@
+[package]
+name = "veyra-tracker"
+version = "0.1.0"
+edition = "2021"
+description = "A chip-tune tracker and synthesiser (NES-style voices, text songs) made to be driven by AI coding agents such as Claude Code"
+license = "MIT"
+publish = false
+
+[dependencies]
+
+[profile.release]
+lto = "thin"
+
+[[bin]]
+name = "vtrk"
+path = "src/main.rs"

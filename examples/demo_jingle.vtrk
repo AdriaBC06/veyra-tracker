@@ -1,0 +1,23 @@
+# demo_jingle: a short victory stinger, played once (no loop). C major, 4/4, 144 BPM.
+# `vtrk render demo_jingle.vtrk out.wav --once` renders it with its tail.
+
+song Demo Jingle
+tempo 144 4
+echo 0.2 0.35 0.3
+
+inst lead
+  vol 12 14 | 13 / 10 7 5 3 2 1 0
+  duty 1
+  vib 0.2 5.5 0.2
+inst bell
+  vol 12 10 8 6 5 4 3 2 1 0
+  wave CEFFEC9631000136ACFFFECA85310012
+inst bass
+  vol 8 7 | 7 / 5 3 0
+
+pattern win 16
+  p1 lead | C5 E5 G5 C6 . . E6 . G6 . . . . . . = |
+  p2 bell | . . . . . . . . C6 . . . E6 . . . |
+  tri bass | C3 . . . . . G2 . C3 . . . . . . = |
+order
+  win
